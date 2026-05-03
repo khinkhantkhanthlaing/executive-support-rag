@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+langchain
+faiss-cpu
+psycopg2-binary
+sqlalchemy
+pydantic
+python-dotenv
+langchain_google_genai
+langchain-community
+langchain-text-splitters

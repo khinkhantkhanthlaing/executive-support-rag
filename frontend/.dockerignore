@@ -1,0 +1,8 @@
+# .dockerignore for frontend
+node_modules
+build
+.env
+.env.*
+.idea/
+.vscode/
+.git/

@@ -1,0 +1,8 @@
+# .dockerignore for project root
+.git
+.vscode
+*.pyc
+__pycache__/
+.env
+.env.*
+.idea/

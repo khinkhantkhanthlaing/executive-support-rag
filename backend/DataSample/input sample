@@ -1,0 +1,17 @@
+"How do I reset my email password?"
+"What should I do if my laptop won't turn on?"
+"Show me recent P1 incidents."
+"How can I access the VPN from home?"
+"Summarize the latest support tickets for Enterprise customers."
+"What are the most common issues reported this week?"
+
+
+{
+  "text": "User cannot access email.",
+  "metadata": {
+    "priority": "P1",
+    "customer_tier": "Enterprise",
+    "category": "Email"
+  }
+}
+
